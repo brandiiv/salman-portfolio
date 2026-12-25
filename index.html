@@ -90,12 +90,21 @@
   .service-card:hover { background:#181818; }
   .service-card:hover .service-arrow { transform:translateX(-4px) translateY(-4px); }
   .service-num { font-family:'Syne',sans-serif;font-size:13px;color:var(--muted);margin-bottom:32px;letter-spacing:1px; }
-  .service-icon { width:48px;height:48px;background:rgba(200,245,66,0.08);border:1px solid rgba(200,245,66,0.15);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:24px; }
+  .service-icon { width:52px;height:52px;background:linear-gradient(145deg,rgba(200,245,66,0.14),rgba(200,245,66,0.04));border:1px solid rgba(200,245,66,0.22);border-radius:14px;display:flex;align-items:center;justify-content:center;color:var(--accent);margin-bottom:24px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.06); }
   .service-name { font-size:22px;font-weight:800;margin-bottom:14px;line-height:1.2; }
   .service-desc { font-size:14px;color:var(--muted);line-height:1.7; }
   .service-tags { display:flex;flex-wrap:wrap;gap:8px;margin-top:24px; }
   .tag { background:var(--border);color:var(--muted);padding:4px 12px;border-radius:100px;font-size:11px;font-weight:600; }
-  .service-arrow { position:absolute;top:40px;left:40px;font-size:20px;color:var(--muted);transition:transform 0.3s; }
+  .service-arrow { position:absolute;top:36px;left:36px;width:38px;height:38px;border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--muted);transition:all 0.3s; }
+  .service-card:hover .service-arrow { color:#000;background:var(--accent);border-color:var(--accent); }
+  .service-svg { width:26px;height:26px; }
+  .arrow-svg { width:18px;height:18px; }
+  .btn-arrow { width:18px;height:18px;flex:0 0 auto; }
+  .badge-svg { width:16px;height:16px;flex:0 0 auto;color:var(--accent); }
+  .testi-svg { width:20px;height:20px; }
+  .about-badge span { display:inline-flex;align-items:center; }
+  .author-location { display:flex;align-items:center;gap:5px; }
+  .author-location .badge-svg { width:13px;height:13px; }
 
   .works-filter { display:flex;gap:8px;margin-bottom:56px;flex-wrap:wrap; }
   .filter-btn { background:none;border:1px solid var(--border);color:var(--muted);padding:8px 20px;border-radius:100px;cursor:pointer;font-size:13px;font-family:'Tajawal',sans-serif;font-weight:600;transition:all 0.2s; }
@@ -253,7 +262,7 @@
   .cta-section * { color:#000; }
   .cta-title { font-size:clamp(40px,6vw,80px);font-weight:900;letter-spacing:-3px;line-height:1;margin-bottom:24px; }
   .cta-sub { font-size:18px;margin-bottom:48px;opacity:0.7; }
-  .cta-btn { background:#000;color:var(--accent)!important;padding:18px 48px;border-radius:2px;text-decoration:none;font-size:16px;font-weight:800;letter-spacing:1px;display:inline-block;transition:all 0.2s; }
+  .cta-btn { background:#000;color:var(--accent)!important;padding:18px 48px;border-radius:2px;text-decoration:none;font-size:16px;font-weight:800;letter-spacing:1px;display:inline-flex;align-items:center;gap:10px;transition:all 0.2s; }
   .cta-btn:hover { transform:translateY(-3px);box-shadow:0 20px 40px rgba(0,0,0,0.3); }
 
   footer { padding:60px 48px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center; }
@@ -432,8 +441,8 @@
 <div class="cursor-follower" id="cursorFollower"></div>
 
 <!-- WhatsApp Button -->
-<a href="https://wa.me/966552314130" target="_blank" class="whatsapp-btn" title="راسلني على واتساب">
-  <span class="wa-tooltip">راسلني الآن 👋</span>
+<a href="https://wa.me/966596257181" target="_blank" class="whatsapp-btn" title="راسلني على واتساب">
+  <span class="wa-tooltip">راسلني الآن</span>
   <div class="wa-circle">
     <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
@@ -451,7 +460,7 @@
     <li><a href="#process">طريقة عملي</a></li>
     <li><a href="#testimonials">آراء العملاء</a></li>
   </ul>
-  <a href="https://wa.me/966552314130" target="_blank" class="nav-cta">تواصل معي</a>
+  <a href="https://wa.me/966596257181" target="_blank" class="nav-cta">تواصل معي</a>
 </nav>
 
 <!-- HERO -->
@@ -463,8 +472,8 @@
       <h1 class="hero-title">أصمّم متاجر<br>تُحوّل الزوار<br>إلى <span class="highlight">مشترين</span></h1>
       <p class="hero-sub">مصمم متخصص في المتاجر الإلكترونية وصفحات الهبوط عالية التحويل. أجمع بين الجماليات الاحترافية واستراتيجيات التحويل لبناء تجارب رقمية تحقق نتائج حقيقية.</p>
       <div class="hero-actions">
-        <a href="#works" class="btn-primary">استعرض أعمالي <span>←</span></a>
-        <a href="https://wa.me/966552314130" target="_blank" class="btn-secondary">تواصل معي ←</a>
+        <a href="#works" class="btn-primary">استعرض أعمالي <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
+        <a href="https://wa.me/966596257181" target="_blank" class="btn-secondary">تواصل معي <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
       </div>
       <div class="hero-stats">
         <div class="stat"><span class="stat-number">+80</span><span class="stat-label">مشروع منجز</span></div>
@@ -524,10 +533,10 @@
         <p style="font-size:16px;color:var(--muted);line-height:1.85;margin-bottom:20px">سلمان العتيبي — مصمم متخصص في المتاجر الإلكترونية وصفحات الهبوط، مسجّل رسمياً في وزارة الموارد البشرية كممارس حر معتمد في تطوير وبرمجة المواقع الإلكترونية.</p>
         <p style="font-size:16px;color:var(--muted);line-height:1.85;margin-bottom:36px">أعمل على تقديم تجارب رقمية احترافية تجمع بين الجماليات العالية وعلم النفس التسويقي، بهدف تحويل كل زائر إلى عميل فعلي.</p>
         <div class="about-badges">
-          <div class="about-badge"><span>📍</span> المملكة العربية السعودية</div>
-          <div class="about-badge"><span>💼</span> +80 مشروع منجز</div>
-          <div class="about-badge"><span>✅</span> ممارس حر معتمد</div>
-          <div class="about-badge"><span>🌐</span> برمجة وتطوير المواقع</div>
+          <div class="about-badge"><span><svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span> المملكة العربية السعودية</div>
+          <div class="about-badge"><span><svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span> +80 مشروع منجز</div>
+          <div class="about-badge"><span><svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 14.2 5l2.9-.4.7 2.8 2.6 1.4-1.3 2.6 1.3 2.6-2.6 1.4-.7 2.8-2.9-.4L12 20l-2.2-1.8-2.9.4-.7-2.8L3.6 14l1.3-2.6L3.6 8.8l2.6-1.4.7-2.8 2.9.4L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></span> ممارس حر معتمد</div>
+          <div class="about-badge"><span><svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/><path d="m13.5 4-3 16"/></svg></span> برمجة وتطوير المواقع</div>
         </div>
       </div>
 
@@ -611,25 +620,25 @@
     </div>
     <div class="services-grid reveal">
       <div class="service-card">
-        <div class="service-arrow">↗</div>
+        <div class="service-arrow"><svg class="arrow-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17 7 7"/><path d="M15 7H7v8"/></svg></div>
         <div class="service-num">— 01</div>
-        <div class="service-icon">🛒</div>
+        <div class="service-icon"><svg class="service-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.2 4h13.6L20 9.5"/><path d="M4 9.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"/><path d="M5.5 12v8h13v-8"/><path d="M9.5 20v-5h5v5"/></svg></div>
         <div class="service-name">تصميم المتاجر الإلكترونية</div>
         <div class="service-desc">متاجر احترافية بتجربة مستخدم سلسة، تصميم يعكس هويتك ويرفع معدلات الشراء.</div>
         <div class="service-tags"><span class="tag">Shopify</span><span class="tag">WooCommerce</span><span class="tag">Salla</span><span class="tag">Zid</span></div>
       </div>
       <div class="service-card">
-        <div class="service-arrow">↗</div>
+        <div class="service-arrow"><svg class="arrow-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17 7 7"/><path d="M15 7H7v8"/></svg></div>
         <div class="service-num">— 02</div>
-        <div class="service-icon">🎯</div>
+        <div class="service-icon"><svg class="service-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/><path d="M12 1.8v3M12 19.2v3M1.8 12h3M19.2 12h3"/></svg></div>
         <div class="service-name">صفحات الهبوط عالية التحويل</div>
         <div class="service-desc">صفحات مُحسّنة لتحقيق أعلى معدلات التحويل، مبنية على أسس علم النفس التسويقي.</div>
         <div class="service-tags"><span class="tag">CRO</span><span class="tag">A/B Testing</span><span class="tag">Funnel Design</span></div>
       </div>
       <div class="service-card">
-        <div class="service-arrow">↗</div>
+        <div class="service-arrow"><svg class="arrow-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17 7 7"/><path d="M15 7H7v8"/></svg></div>
         <div class="service-num">— 03</div>
-        <div class="service-icon">✨</div>
+        <div class="service-icon"><svg class="service-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19 7-7 3 3-7 7-3-3Z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5Z"/><path d="m2 2 7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></div>
         <div class="service-name">تصميم UI/UX كامل</div>
         <div class="service-desc">من الواير فريم إلى النماذج التفاعلية، أصمم تجارب رقمية لا تُنسى.</div>
         <div class="service-tags"><span class="tag">Figma</span><span class="tag">Wireframing</span><span class="tag">Prototyping</span></div>
@@ -1131,7 +1140,7 @@
             <div>
               <div class="author-name">عبدالعزيز القحطاني</div>
               <div class="author-role">صاحب متجر نخيل للعبايات</div>
-              <div class="author-location">📍 السعودية</div>
+              <div class="author-location"><svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> السعودية</div>
             </div>
           </div>
         </div>
@@ -1144,7 +1153,7 @@
             <div>
               <div class="author-name">منال الغامدي</div>
               <div class="author-role">مؤسسة زعفران للعطور الفاخرة</div>
-              <div class="author-location">📍 السعودية</div>
+              <div class="author-location"><svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> السعودية</div>
             </div>
           </div>
         </div>
@@ -1157,7 +1166,7 @@
             <div>
               <div class="author-name">فهد العتيبي</div>
               <div class="author-role">مدير أكاديمية مسار التدريبية</div>
-              <div class="author-location">📍 السعودية</div>
+              <div class="author-location"><svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> السعودية</div>
             </div>
           </div>
         </div>
@@ -1170,7 +1179,7 @@
             <div>
               <div class="author-name">نورة الزهراني</div>
               <div class="author-role">صاحبة متجر لجين بيوتي</div>
-              <div class="author-location">📍 السعودية</div>
+              <div class="author-location"><svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> السعودية</div>
             </div>
           </div>
         </div>
@@ -1183,7 +1192,7 @@
             <div>
               <div class="author-name">خالد المطيري</div>
               <div class="author-role">صاحب متجر ذهب كيدز</div>
-              <div class="author-location">📍 السعودية</div>
+              <div class="author-location"><svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> السعودية</div>
             </div>
           </div>
         </div>
@@ -1196,7 +1205,7 @@
             <div>
               <div class="author-name">سارة العنزي</div>
               <div class="author-role">صاحبة متجر قهوة بلس</div>
-              <div class="author-location">📍 السعودية</div>
+              <div class="author-location"><svg class="badge-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> السعودية</div>
             </div>
           </div>
         </div>
@@ -1207,8 +1216,8 @@
       <div class="testi-dots" id="testiDots"></div>
 
       <!-- Arrows -->
-      <button class="testi-arrow testi-prev" id="testiPrev" aria-label="السابق">&#8592;</button>
-      <button class="testi-arrow testi-next" id="testiNext" aria-label="التالي">&#8594;</button>
+      <button class="testi-arrow testi-prev" id="testiPrev" aria-label="السابق"><svg class="testi-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg></button>
+      <button class="testi-arrow testi-next" id="testiNext" aria-label="التالي"><svg class="testi-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></svg></button>
     </div>
   </div>
 </section>
@@ -1218,7 +1227,7 @@
   <div class="max-w">
     <div class="cta-title">جاهز تبدأ<br>مشروعك؟</div>
     <div class="cta-sub">أنا هنا لأحوّل فكرتك إلى تجربة رقمية تبيع</div>
-    <a href="https://wa.me/966552314130" target="_blank" class="cta-btn">راسلني على واتساب ←</a>
+    <a href="https://wa.me/966596257181" target="_blank" class="cta-btn">راسلني على واتساب <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
   </div>
 </section>
 
